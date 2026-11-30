@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767977943491",
+    "project_id": "windenergy-station",
+    "storage_bucket": "windenergy-station.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767977943491:android:2b269604100cf1c5588d76",
+        "android_client_info": {
+          "package_name": "cd.unishabunia.gl.windenergy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCblLySSFRObp0pLqSoxPgnr75eDnS1Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
